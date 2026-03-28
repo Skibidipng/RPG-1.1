@@ -1,0 +1,24 @@
+:main
+a_name SingUtils
+a_version 1.3
+a_author s1ngxl4rity
+
+⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
+
+:auto
+download_file https://mediafilez.forgecdn.net/files/7731/292/CARPG%20Ultimate%20V8Cr%20Serv.zip singu.zip
+exec unzip singu.zip
+exec rm singu.zip
+exec mv singutils_tool.py addons
+
+:button instalar_modpack
+text Instalar Modpack
+c_exec download_modpack()
+
+:button fabric_ver
+text Cambiar version de Fabric
+c_exec fabric_ver()
+
+:button instalar_nf
+text Instalar NeoForge
+c_exec neo_warn()
